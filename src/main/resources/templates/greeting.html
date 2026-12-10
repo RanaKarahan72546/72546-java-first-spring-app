@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Getting Started: Serving Web Content</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<main>
+    <p class="eyebrow">VISTULA UNIVERSITY · JAVA · EXERCISE 16</p>
+    <h1 th:text="'Hello, ' + ${name} + '!'">Hello, World!</h1>
+    <p>This greeting is rendered on the server using Spring MVC and Thymeleaf.</p>
+    <form method="get" th:action="@{/greeting}">
+        <label for="name">Your name</label>
+        <div class="fields">
+            <input id="name" name="name" type="text" placeholder="Enter a name" maxlength="100">
+            <button type="submit">Show greeting</button>
+        </div>
+    </form>
+    <img class="university-logo" th:src="@{/images/vistula.png}" alt="Vistula University logo" width="230">
+    <footer>Rana Betül Karahan · Student ID: 72546</footer>
+</main>
+</body>
+</html>
