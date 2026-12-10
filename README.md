@@ -21,6 +21,40 @@ name/number. Submitting the form issues a GET request with the name parameter.
 The page adapts to narrow screens, and Thymeleaf escapes the supplied name instead
 of interpreting it as HTML.
 
+## Feature screenshots
+
+These screenshots were captured directly from the running application.
+
+### 1. Plain text HTTP response
+
+The root route returns the controller's text directly through `@ResponseBody`.
+
+![Plain text response from the root controller](docs/screenshots/01-root-response.png)
+
+### 2. Default greeting, form and static image
+
+Opening `/greeting` without a name renders **Hello, World!** and the Vistula image.
+
+![Default Thymeleaf greeting with the name form and Vistula image](docs/screenshots/02-default-greeting.png)
+
+### 3. Custom name through the form
+
+Submitting the name form renders **Hello, Rana!** using the query parameter.
+
+![Custom greeting after submitting the name form](docs/screenshots/03-custom-greeting.png)
+
+### 4. Escaped user input
+
+HTML supplied as the name is displayed as text instead of being executed.
+
+![HTML input safely displayed as text in the greeting](docs/screenshots/04-escaped-input.png)
+
+### 5. Responsive layout
+
+The same page and form fit a narrow mobile viewport without horizontal scrolling.
+
+![Mobile layout of the greeting page](docs/screenshots/05-mobile-layout.png)
+
 ## Technologies and requirements
 
 - JDK 21 or a newer JDK that supports Java 21 compilation.
